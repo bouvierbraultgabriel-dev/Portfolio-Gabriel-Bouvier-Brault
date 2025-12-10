@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio – Gabriel Bouvier-Brault</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* GLOBAL RESET */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* GLOBAL STYLE */
+        body {
+            font-family: "Montserrat", sans-serif;
+            background: linear-gradient(145deg, #0b0b0b, #1a1a1a);
+            color: #f2f2f2;
+            overflow-x: hidden;
+        }
+
+        /* Small grain texture */
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: url("https://www.transparenttextures.com/patterns/asfalt-light.png");
+            opacity: 0.12;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 15, 15, 0.6);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            z-index: 1000;
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #e8e8e8;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffb33b;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: url("MAYA PICTURE 1.png") center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding-left: 80px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.7), transparent);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 65px;
+            color: white;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-shadow: 0 3px 20px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero p {
+            font-size: 19px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            border: 2px solid #ffb33b;
+            color: #ffb33b;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #ffb33b;
+            color: black;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 120px 10%;
+        }
+
+        h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .line {
+            width: 80px;
+            height: 5px;
+            background: #ffb33b;
+            border-radius: 5px;
+            margin-bottom: 40px;
+        }
+
+        /* ABOUT SECTION */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-grid img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255,255,255,0.05);
+        }
+
+        .about-grid p {
+            font-size: 17px;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        /* EXPERIENCE CARDS */
+        .exp-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 30px 35px;
+            border-radius: 20px;
+            margin-bottom: 35px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .exp-card:hover {
+            transform: translateY(-5px);
+            border-color: #ffb33b;
+        }
+
+        .exp-card h3 {
+            margin-bottom: 8px;
+            font-size: 22px;
+        }
+
+        /* DJ SECTION */
+        #dj p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 40px;
+            text-align: center;
+            background: #0e0e0e;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            margin-top: 70px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo"><strong style="font-size:20px;">Gabriel BB</strong></div>
+
+        <div>
+            <a href="#about">À propos</a>
+            <a href="#exp">Parcours</a>
+            <a href="#dj">Musique</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Gabriel Bouvier-Brault</h1>
+            <p>Marketing • Business Development • DJ & Producer</p>
+            <a href="#about" class="btn">Explorer</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>À propos</h2>
+        <div class="line"></div>
+
+        <div class="about-grid">
+            <img src="MAYA PICTURE 1.png">
+
+            <div>
+                <p>
+                    Étudiant à Audencia Bachelor in Management, je me spécialise 
+                    dans le marketing, la communication et le business development.  
+                    DJ & producteur passionné, je mélange énergie créative, rigueur et ambition internationale.
+                </p>
+                <br>
+                <p>
+                    Je recherche un stage de <strong>16 à 20 semaines dès Janvier 2026</strong>
+                    dans un environnement dynamique où je peux apporter impact, précision et vision créative.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="exp">
+        <h2>Parcours & Expériences</h2>
+        <div class="line"></div>
+
+        <div class="exp-card">
+            <h3>Business Developer – SEIF Barcelona</h3>
+            <p><i>Janvier 2025 – Mars 2025</i></p>
+            <p>Lead detection, scraping LinkedIn, Hubspot, cold calling, rendez-vous commerciaux.</p>
+        </div>
+
+        <div class="exp-card">
+            <h3>Host – Casino Barrière La Baule</h3>
+            <p><i>Été 2024 & 2025</i></p>
+            <p>Communication client, marketing, gestion de relation premium.</p>
+        </div>
+
+        <div class="exp-card">
+            <h3>Cofondateur – Vinodencia</h3>
+            <p><i>Depuis 2024</i></p>
+            <p>Organisation d’événements, communication, stratégie club étudiant.</p>
+        </div>
+
+        <div class="exp-card">
+            <h3>DJ – Événements & Soirées</h3>
+            <p><i>Depuis 2025</i></p>
+            <p>Sets pour Vinodencia, soirées privées, événement officiel Dior.</p>
+        </div>
+    </section>
+
+    <!-- DJ SECTION -->
+    <section id="dj">
+        <h2>DJ & Musique</h2>
+        <div class="line"></div>
+
+        <p>
+            Producteur House, Afro & Tech House, je joue lors de soirées privées,
+            événements corporate et clubs. Je travaille sur FL Studio et prépare
+            la sortie de mes premiers tracks.
+        </p>
+
+        <br><br>
+
+        <a class="btn" href="#" target="_blank">
+            <i class="fa-brands fa-soundcloud"></i> Écouter mes sons
+        </a>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="line"></div>
+
+        <p>Email : <strong>bouvierbraultgabriel@gmail.com</strong></p>
+        <p>Téléphone : <strong>+33 7 84 46 86 59</strong></p>
+        <p>LinkedIn : <a href="#" style="color:#ffb33b;">Voir mon profil</a></p>
+    </section>
+
+    <footer>
+        © 2025 – Gabriel Bouvier-Brault
+    </footer>
+
+</body>
+</html>
